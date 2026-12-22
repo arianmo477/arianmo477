@@ -1,80 +1,66 @@
-<div align="center">
+<img src="./assets/turin.svg" width="100%" alt="Arian Mohammadi — Full-stack developer working with applied AI in Turin, Italy" />
 
-# Hi, I'm Arian Mohammadi 👋
+<p align="center">
+  <a href="https://www.linkedin.com/in/arianm8/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://github.com/arianmo477/Portfolio">Portfolio source</a> &nbsp; · &nbsp;
+  <a href="https://huggingface.co/arianmo47">Hugging Face</a> &nbsp; · &nbsp;
+  <a href="https://github.com/arianmo477?tab=repositories">All repositories</a>
+</p>
 
-### Full-Stack Developer · MSc Data Science & Engineering
+I'm **Arian**, a full-stack developer in Turin. I studied Computer Engineering at **Politecnico di Torino**, where I'm now working on my MSc in Data Science and Engineering.
 
-Building software and applied AI systems — from user interfaces and APIs to machine learning and deployment.
+Lately I've been experimenting with AI-generated video. I'm especially interested in how camera movement and narration fit together. When the narrator pauses, should the camera stop moving too?
 
-📍 Turin, Italy · Politecnico di Torino
+## Can you spot the catch?
 
-[LinkedIn](https://www.linkedin.com/in/arianm8/) · [Portfolio](https://github.com/arianmo477/Portfolio) · [Hugging Face](https://huggingface.co/arianmo47)
+A fraud detector gets **99.83% accuracy** on 284,807 transactions. Would you put it in charge of your card?
 
-</div>
+<details>
+<summary><strong>Reveal the catch</strong></summary>
 
----
+Only 492 transactions were fraudulent. A model that calls every payment legitimate gets 284,315 right and catches **zero** cases of fraud.
 
-## About me
+In [Credit Card Fraud Detection](https://github.com/arianmo477/credit-card-fraud-detection), I compared XGBoost, anomaly detectors and autoencoders. I tested how the cost of missed fraud and false alarms changes as you move the decision threshold.
 
-I'm a full-stack developer with a background in computer engineering and machine learning. I enjoy turning complex ideas into reliable, usable software, combining hands-on software development with a research-driven approach to AI.
-
-- **Professional focus:** Full-stack software development, web and mobile applications, API integration and deployment.
-- **Education:** MSc in Data Science and Engineering (in progress) and BSc in Computer Engineering at Politecnico di Torino.
-- **AI interests:** Large language models, retrieval-augmented generation, computer vision, efficient model training and evaluation.
-- **Currently exploring:** End-to-end AI applications, local AI workflows, automation and scalable software architecture.
-
-## Technical stack
-
-| Area | Technologies |
-| :--- | :--- |
-| Frontend & mobile | React, Next.js, TypeScript, JavaScript, React Native, Expo |
-| Backend & databases | Node.js, Express, REST APIs, SQL, SQLite, MongoDB, Python |
-| AI & machine learning | PyTorch, scikit-learn, Hugging Face Transformers, QLoRA, FAISS, RAG |
-| Data science | Pandas, NumPy, NLP, computer vision, anomaly detection, time series |
-| Development & deployment | Git, GitHub Actions, Docker, Linux, Bash, CI/CD |
+</details>
 
 ## Selected projects
 
-### Software engineering
+### [TISER](https://github.com/arianmo477/tiser-multilingual-rag) · Does a solved example help a language model reason about time?
 
-**[Last Race](https://github.com/arianmo477/last_race)**  
-A full-stack route-planning game featuring authenticated sessions, timed gameplay, route validation, persistent game state and a leaderboard.  
-`React` `Node.js` `Express` `SQLite`
+I fine-tuned Qwen2.5-3B on a single **8 GB GPU** using QLoRA. Then I used FAISS to find a similar solved question and added it to the prompt.
 
-**[Personal Portfolio](https://github.com/arianmo477/Portfolio)**  
-A responsive developer portfolio showcasing projects and technical experience, with a contact form integration.  
-`Next.js` `TypeScript` `Formspree`
+On two tests of 100 questions each, retrieval lowered the English model's F1 score but helped the multilingual model.
 
-### Artificial intelligence & data science
+| Test set | F1 without retrieval | F1 with retrieval |
+| :--- | ---: | ---: |
+| English | **0.922** | 0.899 |
+| English, Italian, German and French | 0.850 | **0.882** |
 
-**[TISER Multilingual RAG](https://github.com/arianmo477/tiser-multilingual-rag)**  
-An efficient reproduction and multilingual extension of TISER for temporal reasoning. Fine-tunes Qwen2.5-3B with QLoRA on a single 8 GB GPU, evaluates English, Italian, German and French, and investigates the effect of FAISS-based retrieval. Achieved **0.887 F1** across four languages on a 500-sample evaluation.  
-`Python` `PyTorch` `Transformers` `QLoRA` `FAISS`
+### [Last Race](https://github.com/arianmo477/last_race) · You have 90 seconds to plan a metro route
 
-**[EgoCentric Vision](https://github.com/arianmo477/EgoCentricVisionPolito)**  
-A collaborative computer vision project on Ego4D combining temporal video localization with generative question answering. Evaluates VSLNet, EgoVLP, BERT and Video-LLaVA.  
-`Python` `PyTorch` `Computer Vision` `Multimodal AI`
+You start with 20 coins. Each leg can change your balance, and one invalid connection costs you the round. I built the game in React and put route validation, scoring and the leaderboard behind an Express API with SQLite.
 
-**[Credit Card Fraud Detection](https://github.com/arianmo477/credit-card-fraud-detection)**  
-An end-to-end fraud detection study using 284,807 transactions, comparing supervised, unsupervised and deep learning models with chronological validation and cost-sensitive evaluation.  
-`Python` `scikit-learn` `PyTorch` `Pandas`
+### [Egocentric Vision](https://github.com/arianmo477/EgoCentricVisionPolito) · Where did I leave my keys?
 
-[Explore all public repositories →](https://github.com/arianmo477?tab=repositories)
+To answer a question like that from a first-person video, our team split the problem in two. VSLNet finds the relevant clip in a long recording, then Video-LLaVA watches that clip and generates an answer. We tested the pipeline on Ego4D.
 
-## GitHub contribution activity
+<details>
+<summary><strong>Tools I use</strong></summary>
+
+- **Web and mobile** · TypeScript, JavaScript, React, Next.js, React Native, Expo
+- **Backend and data** · Node.js, Express, Python, SQL, SQLite, MongoDB
+- **Machine learning** · PyTorch, Transformers, scikit-learn, FAISS, pandas, NumPy
+- **Deployment** · Linux, Docker, GitHub Actions, Bash
+
+</details>
+
+## Outside of work
+
+I like chasing a faster half marathon, a cleaner lap in sim racing and the occasional checkmate.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arianmo477/arianmo477/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arianmo477/arianmo477/output/github-contribution-grid-snake.svg">
   <img alt="GitHub contribution activity" src="https://raw.githubusercontent.com/arianmo477/arianmo477/output/github-contribution-grid-snake.svg">
 </picture>
-
----
-
-<div align="center">
-
-🏃 Running · ♟️ Chess · 📚 Continuous learning
-
-**Always learning. Always building.**
-
-</div>
